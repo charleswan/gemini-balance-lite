@@ -1,6 +1,7 @@
 {
   "routes": [
     { "src": "/tvbox.json", "dest": "/static/json/tvbox.json" },
+    { "src": "/tvbox1.json", "dest": "/static/json/tvbox1.json" },
     { "src": "/(.*)", "dest": "/api/vercel_index.js" }
   ]
 }
